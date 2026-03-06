@@ -1,0 +1,8 @@
+// TON Connect manifest
+{
+  "url": "https://t.me/ChainSurvivorTestbot",
+  "name": "TON Chain Survivor",
+  "iconUrl": "https://raw.githubusercontent.com/fatum09/ton-chain-survivor-manifest/refs/heads/main/Ton_Chain.jpg",
+  "termsOfUseUrl": "https://telegra.ph/Terms-of-Use-03-05",
+  "privacyPolicyUrl": "https://telegra.ph/Privacy-Policy-03-05"
+}
